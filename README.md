@@ -7,6 +7,10 @@ I am King Rutherford S. Jael, a Grade 9 scholar from Cesium at the Philippine Sc
 | --- | --- | --- |
 | King Rutherford S. Jael | Student A | https://github.com/Khengables |
 | Althea Joanne G. Villanueva | Student B | https://github.com/ajvillanuevaxyz |
+## Tools We Use
+- Github
+- Vscode
+- Gdocs
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
