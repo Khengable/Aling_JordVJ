@@ -1,4 +1,11 @@
 # Aling_JordVJ
+## Table of Contents
+- [About](#about)
+- [Members](#members)
+- [Tools We Use](#tools-we-use)
+- [Meeting Scheduled](#meeting-schedule)
+- [Contact](#contact)
+- [Learning Goals](#learning-goals)
 ## About
 This course is about Computer Science 3, section Cesium, and taught by Kyle C. Enorio.
 I am King Rutherford S. Jael, a Grade 9 scholar from Cesium at the Philippine Science High School.
