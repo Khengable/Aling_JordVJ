@@ -1,6 +1,6 @@
 # Aling_JordVJ
 ## About
-This repository is for our branching and merge conflict activity.
+This course is about Computer Science 3, section Cesium, and taught by Kyle C. Enorio.
 ## Members
 | Name | Role | Github Username |
 | --- | --- | --- |
