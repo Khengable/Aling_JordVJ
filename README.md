@@ -11,6 +11,11 @@ I am King Rutherford S. Jael, a Grade 9 scholar from Cesium at the Philippine Sc
 - Github
 - Vscode
 - Gdocs
+## Meeting Schedules
+| Day | Time | 
+| --- | --- | 
+| Wednesday | 15:20 | 
+| Thursday | 15:20 | 
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
